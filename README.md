@@ -10,7 +10,7 @@ Microsoft Excel · Power Query · Power Pivot · DAX · Financial Reporting
 
 [**Explore seven reports**](#04--report-library) · [**Decision brief**](#02--decision-brief) · [**Portfolio**](https://arpan-data.github.io/)
 
-![Executive portfolio summary graphic in the original gold and white design palette](screenshots/clean/00-executive-summary.svg)
+![Executive portfolio summary graphic in the forest green and ivory design palette](screenshots/clean/00-executive-summary.svg)
 
 <sub>FY2019–FY2021 / 23 MARKETS / 7 ANALYTICAL REPORTS</sub>
 
@@ -91,6 +91,12 @@ The original white, orange and gold Excel formatting is retained. The following 
 ![Market P&L original report crop](screenshots/clean/05-market-pl.svg)
 
 </details>
+
+### Original workbook evidence
+
+![Original Excel annual P&L PivotTable and Fields pane](screenshots/Screenshot%20p%26l%20by%20fiscal%20year.png)
+
+Original unmodified screenshot. The summary cover is a separate visualization. See the [FY2021 source reconciliation audit](https://github.com/arpan-data/arpan-data.github.io/blob/main/docs/fy2021-reconciliation.md) for the verified fiscal calendar and remaining source-model gap.
 
 ## 04 / Report library
 
